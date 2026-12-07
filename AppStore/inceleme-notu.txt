@@ -1,0 +1,26 @@
+1. SCREEN RECORDING
+A screen recording captured on a physical iPhone is attached to this submission. It starts by launching the app from the Home Screen and shows all four features (Fingers, Coin Flip, Faces, Wheel), including the camera and photo permission prompts. The system prompts are in Turkish because of the device language; the app itself is in English. In the recording, faces are shown on a computer screen. The app has no accounts, no user-generated content that is shared, and no paid content.
+
+2. PURPOSE AND AUDIENCE
+Choose One! helps a group of people make a quick, fair random choice (who goes first, who pays, who starts the game). It is for friends, families and classrooms of any age. It replaces drawing straws with four simple, fair methods on one shared phone.
+
+3. HOW TO USE (no login or setup required)
+- Fingers: two or more people hold a finger on the screen. After a short wait the circles pulse and all but one pop. The switch at the top right chooses "1 by 1" or "At once". iPhone supports up to five simultaneous touches.
+- Coin Flip: tap the screen.
+- Wheel: each person taps the side of the screen where they sit (2 to 10 people), then tap "Spin". The undo button removes the last tap.
+- Faces: allow camera access and have at least two faces in view, then tap "Pick 1 of N". After the result, the button next to "Again" saves the picture to Photos (add-only permission is requested only then). To test alone, a printed photo or a photo of a face on another screen can be used as the second face.
+
+4. EXTERNAL SERVICES
+None. The app makes no network requests and uses no third-party SDKs, analytics, ads or AI services. Only Apple frameworks are used (SwiftUI, AVFoundation, Photos).
+
+5. REGIONAL DIFFERENCES
+None. The app works identically in all regions. The interface is in English.
+
+6. REGULATED INDUSTRY / PROTECTED MATERIAL
+Not applicable. All artwork is original and drawn in code.
+
+FACE DATA
+- The app uses AVFoundation's face detection (AVCaptureMetadataOutput) only to get the on-screen position of faces while the Faces screen is open. It does not recognize or identify people, does not create face templates, and does not use the TrueDepth API or ARKit.
+- Face positions exist only in memory while the Faces screen is open. They are never stored, shared with third parties or sent off the device.
+- A single camera frame is held in memory after a result. It is written to the user's photo library only if the user taps the save button; otherwise it is discarded.
+- The privacy policy describes this in the section "Camera and face data".

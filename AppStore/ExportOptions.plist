@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+	<key>method</key><string>app-store-connect</string>
+	<key>destination</key><string>export</string>
+	<key>teamID</key><string>HB7JPU829Y</string>
+	<key>signingStyle</key><string>manual</string>
+	<key>signingCertificate</key><string>8698FAEC3C3D5793883DA75138C6502FB04A6B85</string>
+	<key>provisioningProfiles</key><dict><key>com.cengizbahadirr.chooseone</key><string>Choose One App Store</string></dict>
+	<key>uploadSymbols</key><true/>
+	<key>manageAppVersionAndBuildNumber</key><false/>
+</dict></plist>
